@@ -1,0 +1,33 @@
+name: chess_free
+description: "Free chess game - no ads, no purchases"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  chess: ^0.8.1
+  provider: ^6.1.2
+  shared_preferences: ^2.3.0
+  audioplayers: ^6.0.0
+  cupertino_icons: ^1.0.8
+  stockfish:
+    path: packages/stockfish
+  flutter_svg: ^2.0.10+1
+  share_plus: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/pieces/california/
+    - assets/pieces/cburnett/

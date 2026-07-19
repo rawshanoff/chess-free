@@ -1,0 +1,72 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Gradle / CMake / NDK build output anywhere in the repo (Flutter's own
+# /build/ rule above only covers the root-level Flutter build dir — this
+# also catches packages/stockfish's native CMake cache, which contains
+# huge intermediate .o files and copied NNUE network weights, 100MB+ each)
+**/build/
+**/.gradle/
+**/.cxx/
+**/.externalNativeBuild/
+
+# Signing credentials — NEVER commit these (losing the keystore/passwords
+# means you can never publish an update to this app again on Play)
+android/key.properties
+android/keystore/
+*.jks
+*.keystore
+
+# Local machine config (SDK paths etc. — machine-specific, not portable)
+android/local.properties
+**/local.properties
+
+# Large raw data dump used once to generate puzzle_service.dart — not
+# needed to build the app, and far too large for a normal git repo
+/puzzles_raw.csv.zst
+
+# Claude Code local session/permission settings — machine-specific
+.claude/
