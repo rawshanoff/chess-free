@@ -344,7 +344,9 @@ class _HomeScreenState extends State<HomeScreen> {
       applicationIcon: const Text('♔', style: TextStyle(fontSize: 40)),
       applicationLegalese:
           'Chess Free — бесплатная шахматная игра без рекламы и покупок.\n\n'
-          'Использует шахматный движок Stockfish, распространяемый по лицензии GNU GPLv3.\n'
+          'Распространяется под лицензией GNU GPLv3, так как использует '
+          'шахматный движок Stockfish (тоже GPLv3), работающий прямо на устройстве.\n\n'
+          'Исходный код приложения: https://github.com/rawshanoff/chess-free\n'
           'Исходный код Stockfish: https://github.com/official-stockfish/Stockfish',
       children: [
         TextButton(
